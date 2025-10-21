@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Lisans Ekle</title>
+  <link rel="stylesheet" type="text/css" href="/css/styles.css">
+</head>
+<body>
+<div class="container">
+  <nav class="sidebar">
+    <ul>
+      <li><a href="/lisans-ekle">Lisans Ekle</a></li>
+      <li><a href="/lisans-liste">Lisans Listesi</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="form-container">
+      <h1>Lisans Ekle</h1>
+      <form action="/lisans-ekle" method="post" enctype="multipart/form-data"> <!-- Dosya yükleme için enctype ekleyin -->
+        <label for="lisansAdi">Lisans Adı:</label>
+        <input type="text" id="lisansAdi" name="lisansAdi" required>
+
+        <label for="baslamaTarihi">Baslama Tarihi:</label>
+        <input type="date" id="baslamaTarihi" name="baslamaTarihi" required>
+
+        <label for="bitisTarihi">Bitiş Tarihi:</label>
+        <input type="date" id="bitisTarihi" name="bitisTarihi" required>
+
+        <label for="ilgiliKisi">İlgili Kişi:</label>
+        <input type="text" id="ilgiliKisi" name="ilgiliKisi" required>
+
+        <label for="lisansAdedi">Lisans Adedi:</label>
+        <input type="text" id="lisansAdedi" name="lisansAdedi" required>
+
+        <label for="birimFiyat">Birim Fiyat:</label>
+        <input type="text" id="birimFiyat" name="birimFiyat" required>
+
+        <label for="toplamFiyat">Toplam Fiyat:</label>
+        <input type="text" id="toplamFiyat" name="toplamFiyat" required>
+
+        <label for="file">Dosya Yükle:</label>
+        <input type="file" id="file" name="file" required>
+
+        <button type="submit">Ekle</button>
+      </form>
+      <br>
+      <a href="/lisans-liste">Lisansları Görüntüle</a>
+    </div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Lisans Yönetimi</title>
+  <link rel="stylesheet" type="text/css" href="/css/styles.css">
+</head>
+<body>
+<header>
+  <div class="navbar">
+    <h1>Lisans Yönetim Sistemi</h1>
+    <nav>
+      <ul>
+        <li><a href="/lisans-ekle">Lisans Ekle</a></li>
+        <li><a href="/lisans-liste">Lisans Listesi</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <main>
+    <div th:replace="${content}"></div> <!-- İçerik yerleştirme alanı -->
+  </main>
+</div>
+</body>
+</html>

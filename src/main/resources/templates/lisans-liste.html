@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Lisans Listesi</title>
+  <link rel="stylesheet" type="text/css" href="/css/styles.css">
+</head>
+<body>
+<div class="container">
+  <nav class="sidebar">
+    <ul>
+      <li><a href="/lisans-ekle">Lisans Ekle</a></li>
+      <li><a href="/lisans-liste">Lisans Listesi</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="table-container">
+      <h1>Lisans Listesi</h1>
+      <table>
+        <thead>
+        <tr>
+          <th>Lisans Adı</th>
+          <th>İlgili Kişi</th>
+          <th>Başlama Tarihi Adı</th>
+          <th>Bitiş Tarihi</th>
+          <th>Lisans Adedi</th>
+          <th>Birim Fiyat</th>
+          <th>Toplam Fiyat</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="lisans : ${lisanslar}">
+          <td th:text="${lisans.lisansAdi}"></td>
+          <td th:text="${lisans.ilgiliKisi}"></td>
+          <td th:text="${lisans.baslamaTarihi}"></td>
+          <td th:text="${lisans.bitisTarihi}"></td>
+          <td th:text="${lisans.lisansAdedi}"></td>
+          <td th:text="${lisans.birimFiyat}"></td>
+          <td th:text="${lisans.toplamFiyat}"></td>
+          <td>
+            <!-- Burada dosya indirme linkini kullanabilirsiniz -->
+            <a th:href="@{/download/{id}(id=${lisans.id})}">İndir</a>
+          </td>
+        </tr>
+        </tbody>
+      </table>
+      <br>
+      <a href="/lisans-ekle">Yeni Lisans Ekle</a>
+    </div>
+  </main>
+</div>
+</body>
+</html>

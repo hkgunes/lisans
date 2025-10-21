@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:h2:file:./data/testdb;DB_CLOSE_ON_EXIT=FALSE
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: org.h2.Driver
+      SPRING_DATASOURCE_USERNAME: sa
+      SPRING_DATASOURCE_PASSWORD: ""
+      SPRING_H2_CONSOLE_ENABLED: "true"
+    volumes:
+      - ./uploads:/app/uploads
+
+  h2:
+    image: oscarh/seh2:1.4.200
+    ports:
+      - "8082:8082"
+    environment:
+      - H2_OPTIONS="-ifNotExists"

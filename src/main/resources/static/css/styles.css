@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #343a40; /* Üst menü arka plan rengi */
+    color: white;
+    padding: 10px 20px; /* Üst ve alt boştan ekle */
+}
+
+.navbar {
+    display: flex; /* Dikey düzeni ayarla */
+    justify-content: space-between; /* Uç kenarları birbirinden ayır */
+}
+
+.navbar h1 {
+    margin: 0; /* Başlığı hizala */
+}
+
+.navbar nav ul {
+    list-style: none; /* Noktaları kaldır */
+    padding: 0; /* İç boşluğu kaldır */
+    margin: 0; /* Dış boşluğu kaldır */
+}
+
+.navbar nav ul li {
+    display: inline; /* Dikey yerine yatay düzenleme yap */
+    margin-left: 20px; /* Sol boşluk */
+}
+
+.navbar nav ul li a {
+    color: white; /* Beyaz metin */
+    text-decoration: none; /* Altı çizili kaldır */
+}
+
+.navbar nav ul li a:hover {
+    text-decoration: underline; /* Hover'da alt çizgi ekle */
+}
+
+.container {
+    display: flex;
+    margin-top: 20px; /* Menü çubuğuna yerleştir */
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #343a40;
+    padding: 20px;
+    height: calc(100vh - 50px); /* Tam yükseklik - üst menü yüksekliği */
+    position: fixed; /* Sabit menü */
+}
+
+.sidebar ul {
+    list-style: none; /* Noktaları kaldır */
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    color: white; /* Beyaz metin */
+    text-decoration: none;
+    display: block; /* Tüm alanı kapla */
+    padding: 10px; /* İç boşluk */
+    border-radius: 5px; /* Kenarları yuvarla */
+}
+
+.sidebar ul li a:hover {
+    background-color: #495057; /* Hover efekti */
+}
+
+main {
+    margin-left: 270px; /* Yan menü genişliğinden sonra içerik alanı */
+    padding: 20px;
+    flex: 1;
+    background-color: white; /* Ana içerik alanının arka planı */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Gölgelendirme */
+}
+
+h1 {
+    color: #333;
+}
+
+.form-container, .table-container {
+    margin: 0 auto;
+    max-width: 600px; /* Maximum genişlik ayarları */
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Gölgelendirme */
+}
+
+form {
+    display: flex;
+    flex-direction: column; /* Dikey hizalama */
+}
+
+form input, form button {
+    margin: 10px 0; /* Yataydaki boşluk */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #5cb85c; /* Yeşil arka plan */
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4cae4c; /* Hover efekt */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
