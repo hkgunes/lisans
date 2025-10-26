@@ -1,1 +1,3 @@
-"Yeni de§iŸiklik!"   # ™rnek de§iŸiklik
+mvn clean package  --> bu komut ile jar paketi oluÅŸuyor
+
+ docker-compose up --build -d
