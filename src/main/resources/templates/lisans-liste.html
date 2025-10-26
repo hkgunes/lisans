@@ -24,17 +24,20 @@
           <th>Başlama Tarihi Adı</th>
           <th>Bitiş Tarihi</th>
           <th>Lisans Adedi</th>
+          <th>Siparis Numarası</th>
           <th>Birim Fiyat</th>
           <th>Toplam Fiyat</th>
         </tr>
         </thead>
         <tbody>
-        <tr th:each="lisans : ${lisanslar}">
+        <tr th:each="lisans : ${lisanslar}"
+            th:class="${lisans.bitisTarihi.isBefore(T(java.time.LocalDate).now().plusDays(2))} ? 'warning'">
           <td th:text="${lisans.lisansAdi}"></td>
           <td th:text="${lisans.ilgiliKisi}"></td>
           <td th:text="${lisans.baslamaTarihi}"></td>
           <td th:text="${lisans.bitisTarihi}"></td>
           <td th:text="${lisans.lisansAdedi}"></td>
+          <td th:text="${lisans.siparisNo}"></td>
           <td th:text="${lisans.birimFiyat}"></td>
           <td th:text="${lisans.toplamFiyat}"></td>
           <td>

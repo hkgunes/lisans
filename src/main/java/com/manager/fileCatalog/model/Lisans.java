@@ -18,10 +18,19 @@ public class Lisans {
     private LocalDate baslamaTarihi; // Yeni alan
     private LocalDate bitisTarihi; // Bitiş tarihi
     private String ilgiliKisi; // İlgili kişi
-    private int lisansAdedi; // Lisans adedi
+    private int lisansAdedi;
+    private int siparisNo;// Lisans adedi
     private double birimFiyat; // Birim fiyat
     private double toplamFiyat; // Toplam fiyat
     private String filePath; //
+
+    public int getSiparisNo() {
+        return siparisNo;
+    }
+
+    public void setSiparisNo(int siparisNo) {
+        this.siparisNo = siparisNo;
+    }
 
     public LocalDate getBaslamaTarihi() {
         return baslamaTarihi;

@@ -37,6 +37,7 @@ public class LisansController {
                              @RequestParam LocalDate bitisTarihi,
                              @RequestParam String ilgiliKisi,
                              @RequestParam int lisansAdedi,
+                             @RequestParam int siparisNo,
                              @RequestParam double birimFiyat,
                              @RequestParam double toplamFiyat,
                              @RequestParam("file") MultipartFile file) {
@@ -47,7 +48,8 @@ public class LisansController {
         lisans.setBaslamaTarihi(baslamaTarihi); // Yeni alan
         lisans.setBitisTarihi(bitisTarihi);
         lisans.setIlgiliKisi(ilgiliKisi);
-        lisans.setLisansAdedi(lisansAdedi); // Yeni alan
+        lisans.setLisansAdedi(lisansAdedi);
+        lisans.setSiparisNo(siparisNo); // Yeni alan
         lisans.setBirimFiyat(birimFiyat); // Yeni alan
         lisans.setToplamFiyat(toplamFiyat); // Yeni alan
 

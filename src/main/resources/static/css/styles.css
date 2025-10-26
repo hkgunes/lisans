@@ -74,6 +74,11 @@ header {
     background-color: #495057; /* Hover efekti */
 }
 
+.warning {
+    background-color: red; /* Uyarı rengi */
+    color: white; /* Yazı rengi */
+}
+
 main {
     margin-left: 270px; /* Yan menü genişliğinden sonra içerik alanı */
     padding: 20px;
