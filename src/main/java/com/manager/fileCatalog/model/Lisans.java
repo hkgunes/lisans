@@ -24,6 +24,10 @@ public class Lisans {
     private double toplamFiyat; // Toplam fiyat
     private String filePath; //
 
+    private String ilgiliKisi;
+    private String ilgiliEmail;
+    private boolean notificationSent = false;
+
     public int getSiparisNo() {
         return siparisNo;
     }
